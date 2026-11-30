@@ -1,5 +1,5 @@
 {
   "version": "1.2.24",
-  "notes": "# Carify v1.2.24\n\n## What's changed\n- Preserve telemetry controls in top status row\n- Fix GPS speed updates and expand cockpit OBD controls\n\n## Build\n- Version: 1.2.24\n- Commit: 44208f8ac6ddca094e91d37980171d4be84a7132\n",
+  "notes": "# Carify v1.2.24\n\n## What's changed\n- Fix cockpit speed, telemetry layout and persistent offline album art\n\n## Build\n- Version: 1.2.24\n- Commit: 0a7db0de57e6bd2068932a3b437574571c09c81a\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
