@@ -1,5 +1,5 @@
 {
-  "version": "1.2.20",
-  "notes": "# Carify v1.2.20\n\n## What's changed\n- Increase Grand Tour full-map clock overlay by 4sp only\n- Prepare Carify 1.2.20 release version\n- Prepare Carify 1.2.20 release version\n- Translate video and Bluetooth music settings into English\n- Give Grand Tour outer cockpit pill the matching accent outline\n- Fix video carousel gating and polish premium map/media layouts\n\n## Build\n- Version: 1.2.20\n- Commit: 4234b16aa89fb9d5119c91d97106b3aa26acc0aa\n",
+  "version": "1.2.21",
+  "notes": "# Carify v1.2.21\n\n## What's changed\n- Carify 1.2.21 — fix cockpit clock, Elegantly player and video translations\n\n## Build\n- Version: 1.2.21\n- Commit: 3e32d4ea28190a2b8f4de00783c21eb97cf51cc3\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
