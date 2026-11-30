@@ -1,5 +1,5 @@
 {
-  "version": "1.2.21",
-  "notes": "# Carify v1.2.21\n\n## What's changed\n- Carify 1.2.21 — fix cockpit clock, Elegantly player and video translations\n\n## Build\n- Version: 1.2.21\n- Commit: 3e32d4ea28190a2b8f4de00783c21eb97cf51cc3\n",
+  "version": "1.2.22",
+  "notes": "# Carify v1.2.22\n\n## What's changed\n- Translate driving warning and make cockpit swipes bidirectional\n\n## Build\n- Version: 1.2.22\n- Commit: dcf1fe674d4ea1938213a9f1f7c9690a4278477b\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
