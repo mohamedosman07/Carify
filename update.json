@@ -1,5 +1,5 @@
 {
-  "version": "1.2.25",
-  "notes": "# Carify v1.2.25\n\n## What's changed\n- Prepare Carify 1.2.25 with corrected cockpit panels and offline artwork cache\n- Fix cockpit speed, telemetry layout and persistent offline album art\n\n## Build\n- Version: 1.2.25\n- Commit: 02bf8b370ed89faff5364712424d5119356ac73b\n",
+  "version": "1.2.26",
+  "notes": "# Carify v1.2.26\n\n## What's changed\n- Fix cockpit OBD and TPMS side-by-side layout and readability\n\n## Build\n- Version: 1.2.26\n- Commit: 2795fe961e356763b9bf2377b972e41bcc3526f4\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
