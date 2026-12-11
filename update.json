@@ -1,5 +1,5 @@
 {
-  "version": "1.2.31",
-  "notes": "# Carify v1.2.31\n\n## What's changed\n- Bump fully localized Carify release to 1.2.31\n- Complete map settings and offline map translations\n\n## Build\n- Version: 1.2.31\n- Commit: e39c5099c84202a0327203f5d58e9812ffa83fae\n",
+  "version": "1.2.32",
+  "notes": "# Carify v1.2.32\n\n## What's changed\n- Complete map navigation helper localization and bump release\n- Bump fully localized Carify release to 1.2.31\n- Complete map settings and offline map translations\n\n## Build\n- Version: 1.2.32\n- Commit: 9a2299ec61fc081aaf50b408df8bb2d982a1589e\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
