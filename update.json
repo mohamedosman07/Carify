@@ -1,5 +1,5 @@
 {
   "version": "1.2.27",
-  "notes": "# Carify v1.2.27\n\n## What's changed\n- Carify 1.2.27 — StradaOS 2.49 features, Mirage Glass and OBD fix\n\n## Build\n- Version: 1.2.27\n- Commit: 5b4e1831024ec6411c694c58b92b75d8e44a86cc\n",
+  "notes": "# Carify v1.2.27\n\n## What's changed\n- Route Mirage Glass labels through Carify localization\n- Fix Mirage Glass localization in Arabic and English\n\n## Build\n- Version: 1.2.27\n- Commit: a5f70c570b240469ac8e53ad566fe6a18e60b76d\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
