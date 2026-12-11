@@ -1,5 +1,5 @@
 {
-  "version": "1.2.26",
-  "notes": "# Carify v1.2.26\n\n## What's changed\n- Fix cockpit OBD and TPMS side-by-side layout and readability\n\n## Build\n- Version: 1.2.26\n- Commit: 2795fe961e356763b9bf2377b972e41bcc3526f4\n",
+  "version": "1.2.27",
+  "notes": "# Carify v1.2.27\n\n## What's changed\n- Carify 1.2.27 — StradaOS 2.49 features, Mirage Glass and OBD fix\n\n## Build\n- Version: 1.2.27\n- Commit: 5b4e1831024ec6411c694c58b92b75d8e44a86cc\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
