@@ -1,5 +1,5 @@
 {
   "version": "1.2.27",
-  "notes": "# Carify v1.2.27\n\n## What's changed\n- Route Mirage Glass labels through Carify localization\n- Fix Mirage Glass localization in Arabic and English\n\n## Build\n- Version: 1.2.27\n- Commit: a5f70c570b240469ac8e53ad566fe6a18e60b76d\n",
+  "notes": "# Carify v1.2.27\n\n## What's changed\n- Fix Mirage Glass localization in Arabic and English\n\n## Build\n- Version: 1.2.27\n- Commit: 09f3750dec9d666735ccb26ab532472b63bc234b\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
