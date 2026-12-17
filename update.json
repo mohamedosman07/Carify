@@ -1,5 +1,5 @@
 {
-  "version": "1.2.36",
-  "notes": "# Carify v1.2.36\n\n## What's changed\n- Carify 1.2.36 — Refine Crystal music player\n\n## Build\n- Version: 1.2.36\n- Commit: 56fa48d0031029784c0aec8f51c8afcc83219c18\n",
+  "version": "1.2.37",
+  "notes": "# Carify v1.2.37\n\n## What's changed\n- Carify 1.2.37 — Center Crystal music and fix online covers\n\n## Build\n- Version: 1.2.37\n- Commit: abc3803007c75aa521eed9f2a66aecbf54d3a02c\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
