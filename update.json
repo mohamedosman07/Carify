@@ -1,5 +1,5 @@
 {
-  "version": "1.2.32",
-  "notes": "# Carify v1.2.32\n\n## What's changed\n- Complete map navigation helper localization and bump release\n- Bump fully localized Carify release to 1.2.31\n- Complete map settings and offline map translations\n\n## Build\n- Version: 1.2.32\n- Commit: 9a2299ec61fc081aaf50b408df8bb2d982a1589e\n",
+  "version": "1.2.33",
+  "notes": "# Carify v1.2.33\n\n## What's changed\n- Integrate StradaOS 2.53 Crystal and map improvements\n\n## Build\n- Version: 1.2.33\n- Commit: 1cdfaa24b21100a408950167e21db6a7f30281e2\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
