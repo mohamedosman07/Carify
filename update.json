@@ -1,5 +1,5 @@
 {
-  "version": "1.2.35",
-  "notes": "# Carify v1.2.35\n\n## What's changed\n- Carify 1.2.35 — Fix Crystal dashboard layout\n\n## Build\n- Version: 1.2.35\n- Commit: 2e9349ed049d69c26817ec7ba6d157225db4c050\n",
+  "version": "1.2.36",
+  "notes": "# Carify v1.2.36\n\n## What's changed\n- Carify 1.2.36 — Refine Crystal music player\n\n## Build\n- Version: 1.2.36\n- Commit: 56fa48d0031029784c0aec8f51c8afcc83219c18\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
