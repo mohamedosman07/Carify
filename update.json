@@ -1,5 +1,5 @@
 {
-  "version": "1.2.44",
-  "notes": "# Carify v1.2.44\n\n## What's changed\n- Bump Carify release to v1.2.44\n- Use GPS speed for map speed display\n\n## Build\n- Version: 1.2.44\n- Commit: 2305480edd439c1d69a663208273e734b848ac92\n",
+  "version": "1.2.45",
+  "notes": "# Carify v1.2.45\n\n## What's changed\n- Improve ELM327 Bluetooth and OBD protocol compatibility\n\n## Build\n- Version: 1.2.45\n- Commit: 66a55aa98fd6bc2fbca1dfdfb3c18fd247b6e7b7\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
