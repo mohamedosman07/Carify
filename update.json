@@ -1,5 +1,5 @@
 {
-  "version": "1.2.46",
-  "notes": "# Carify v1.2.46\n\n## What's changed\n- Stabilize OBD reconnect, GPS map speed and music progress\n\n## Build\n- Version: 1.2.46\n- Commit: edafc9520717d07da6b9faf1a8a37a0e4603280a\n",
+  "version": "1.2.47",
+  "notes": "# Carify v1.2.47\n\n## What's changed\n- Fix Crystal GPS speed strip updates\n\n## Build\n- Version: 1.2.47\n- Commit: be9ae7c1943653616d74f4b4d215240987caf52f\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
