@@ -1,5 +1,5 @@
 {
-  "version": "1.2.40",
-  "notes": "# Carify v1.2.40\n\n## What's changed\n- Restore StradaOS 2.53 Crystal light rendering and expose freeform map setting\n- Improve Crystal light glass, telemetry overlay sizing and Anghami-first artwork search\n\n## Build\n- Version: 1.2.40\n- Commit: cfe34449b0333259496c84999bdc8c46138e7e01\n",
+  "version": "1.2.41",
+  "notes": "# Carify v1.2.41\n\n## What's changed\n- Fix Crystal light frosted glass and restore TPMS overlay visibility\n\n## Build\n- Version: 1.2.41\n- Commit: f1c8b81de980e4fd64f2a7c1d59f190fd9cfa86c\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
