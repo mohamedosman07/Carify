@@ -1,5 +1,5 @@
 {
-  "version": "1.2.42",
-  "notes": "# Carify v1.2.42\n\n## What's changed\n- Keep Crystal light glass fallback translucent after live blur resumes\n- Scope liquid glass and floating map changes to Crystal Light\n- Preserve Crystal dark mode and align floating light glass panels\n- Make Crystal light panels liquid glass and float the map card\n\n## Build\n- Version: 1.2.42\n- Commit: 8271ef6046ab27c4391a26e83dfd556de8ad9250\n",
+  "version": "1.2.43",
+  "notes": "# Carify v1.2.43\n\n## What's changed\n- Carify 1.2.43 — Crystal dark glass and layout fixes\n\n## Build\n- Version: 1.2.43\n- Commit: e471770daf1b9cce7aa3ce5d768ae64533e97bf4\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
