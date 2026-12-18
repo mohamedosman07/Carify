@@ -1,5 +1,5 @@
 {
-  "version": "1.2.45",
-  "notes": "# Carify v1.2.45\n\n## What's changed\n- Improve ELM327 Bluetooth and OBD protocol compatibility\n\n## Build\n- Version: 1.2.45\n- Commit: 66a55aa98fd6bc2fbca1dfdfb3c18fd247b6e7b7\n",
+  "version": "1.2.46",
+  "notes": "# Carify v1.2.46\n\n## What's changed\n- Stabilize OBD reconnect, GPS map speed and music progress\n\n## Build\n- Version: 1.2.46\n- Commit: edafc9520717d07da6b9faf1a8a37a0e4603280a\n",
   "source_archive": "https://github.com/mohamedosman07/Carify/releases/latest"
 }
